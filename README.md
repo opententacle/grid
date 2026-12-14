@@ -19,7 +19,7 @@ All data processing happens in the browser. No backend.
 
 ## Stack
 
-Vite · TypeScript · Lit · d3 (modules) · Font Awesome · Biome · Vitest · PostHog (cookieless, optional)
+Vite · TypeScript · Lit · d3 (modules) · Font Awesome · Biome · Vitest · PostHog (consent banner, cookieless on reject, optional)
 
 ## Development
 

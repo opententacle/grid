@@ -102,11 +102,11 @@ For each calendar month in the data:
 ### FR-15 Author and legal
 - Footer: author name, subtle links to LinkedIn and GitHub.
 - Impressum page/section with placeholders the owner fills in (config file).
-- A separate privacy page (`/datenschutz.html`, footer link "Datenschutz / Privacy"): the app stores no personal data; the CSV stays in the browser; only anonymous, cookieless usage statistics (PostHog EU) are collected; no cookies, no local storage except language and theme preference (strictly necessary, ePrivacy exemption).
+- A separate privacy page (`/datenschutz.html`, footer link "Datenschutz / Privacy"): the CSV stays in the browser; usage statistics (PostHog EU) need consent for cookies (see FR-16); local storage for language and theme preference (strictly necessary, ePrivacy exemption).
 - The Impressum is a separate page too (`/impressum.html`), filled from the config file.
 
 ### FR-16 Analytics
-- PostHog, EU host, no cookies (`persistence: "memory"`), no autocapture of input values, no session recording.
+- PostHog, EU host, consent banner (`gc-consent`) with equal "Accept" and "Reject" buttons, "Cookie settings" in the footer to change the choice. `cookieless_mode: "on_reject"`: nothing sent or stored before a choice; cookie-based ID (shared on `.opententacle.com`) after "Accept"; cookieless after "Reject". No remote config / flag calls, no autocapture of input values, no session recording.
 - Events: page view, operator selected, file parsed (row count, month count; no consumption values), year changed, language changed, theme changed, error.
 - The key comes from a build-time variable. Without a key, analytics is off.
 
@@ -158,6 +158,6 @@ Not modelled in version 1: WiNAP (winter reduction Oct–Mar 23–5 h; the draft
 
 - D-1 (owner) Tariffs 2027–2030: 2027 per grid area from the SNE-T-V 2027 draft (29.10.2026); final stage 2029 per grid area along the E-Control model; 2028 is the midpoint, 2030 equals 2029. The calculation follows the SNE-G-V rules as close as possible (monthly highest quarter-hour, 2 decimals, minimum 2 kW, 10 kW threshold, 1.5 × price above per draft, flat fee January–November 2027).
 - D-2 (owner) Cost scope: gross all-in by default, net toggle.
-- D-3 (owner) PostHog: cookieless, EU host, no consent banner. Separate privacy page.
+- D-3 (owner) PostHog: EU host, consent banner (`cookieless_mode: "on_reject"`): nothing before a choice, cookie-based after "Accept", cookieless after "Reject". Consent cookie `ot_consent` shared on `.opententacle.com`. Separate privacy page. (Changed 2026-12-14; before: cookieless, no banner.)
 - D-5 (owner) Footer: author name, subtle LinkedIn and GitHub links. Disclaimer: rough estimate, values can contain mistakes, no liability.
 - D-4 The sample CSV in `exports/` contains personal data. It is not committed (`.gitignore`). Tests use synthetic data.

@@ -4,6 +4,7 @@ import { css, html } from "lit";
 import { AUTHOR } from "../config";
 import { t } from "../i18n/i18n";
 import { BaseElement, define, fa, sharedStyles } from "./base";
+import { showConsentBanner } from "./gc-consent";
 
 const VERSION = (import.meta.env.VITE_APP_VERSION as string | undefined) || "dev";
 
@@ -81,6 +82,14 @@ export class GcFooter extends BaseElement {
         <a href="./faq.html">${t("footer.faq")}</a>
         <a href="./datenschutz.html">${t("footer.privacy")}</a>
         <a href="./impressum.html">${t("footer.imprint")}</a>
+        ${
+          import.meta.env.VITE_POSTHOG_KEY
+            ? html`<a href="#" @click=${(e: Event) => {
+                e.preventDefault();
+                showConsentBanner();
+              }}>${t("footer.consent")}</a>`
+            : ""
+        }
         <a href=${releaseUrl(VERSION)} target="_blank" rel="noopener noreferrer"
           title=${t("footer.releaseNotes")}>${t("footer.version", { version: VERSION })}</a>
       </nav>

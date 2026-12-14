@@ -168,24 +168,33 @@ export const en: Record<MessageKey, string> = {
   "footer.back": "Back to the calculator",
   "footer.version": "Version {version}",
   "footer.releaseNotes": "Release notes on GitHub",
+  "footer.consent": "Cookie settings",
+
+  "consent.title": "May we count your visit?",
+  "consent.text":
+    "With your consent, PostHog (servers in the EU) measures how this website is used and recognises returning visits with a cookie on all *.opententacle.com sites. Without consent we only count anonymously, with no cookies and nothing stored on your device. Your metering data never leaves the browser. You can change your choice at any time under “Cookie settings”.",
+  "consent.more": "More in the privacy notice.",
+  "consent.accept": "Accept",
+  "consent.reject": "Reject",
 
   "privacy.title": "Privacy",
-  "privacy.intro": "This website stores no personal data. We use no cookies.",
+  "privacy.intro":
+    "Your metering data never leaves your browser. For usage statistics we ask for your consent on your first visit.",
   "privacy.csv.title": "Your metering data",
   "privacy.csv.text":
     "The CSV file is processed only locally in your browser. It is not sent to a server and not stored. When you close or reload the page, the data is gone.",
-  "privacy.analytics.title": "Anonymous usage statistics",
+  "privacy.analytics.title": "Usage statistics (PostHog)",
   "privacy.analytics.text":
-    "For anonymous usage statistics we use PostHog (PostHog Inc., servers in the EU, Frankfurt). PostHog runs without cookies and without storage on your device; each page view counts as a new, anonymous visit. We record only page views and interactions (e.g. “file read”, “tariff year changed”) with rough figures such as the number of months. No consumption values, no metering point numbers, no file names. IP addresses are not stored.",
+    "For usage statistics we use PostHog (PostHog Inc., servers in the EU, Frankfurt) as our processor. We record only page views and interactions (e.g. “file read”, “tariff year changed”) with rough figures such as the number of months, plus browser, device type, referrer and time. No consumption values, no metering point numbers, no file names. IP addresses are not stored. If you accept (Art. 6(1)(a) GDPR, § 165(3) TKG 2021), PostHog stores a random, pseudonymous ID in a cookie and in local storage (valid for 1 year). This lets us recognise returning visits on grid.opententacle.com and opententacle.com. If you reject, PostHog stores nothing on your device; visits are only counted anonymously, with a hash that PostHog makes on its server and changes daily (legitimate interest, Art. 6(1)(f) GDPR).",
   "privacy.storage.title": "Local settings",
   "privacy.storage.text":
-    "Your choice of language and color scheme is kept in your browser's local storage (localStorage), so it stays for your next visit. This data does not leave your device.",
+    "Your choice of language and color scheme is kept in your browser's local storage (localStorage), so it stays for your next visit. Your choice about usage statistics is kept in the cookies “ot_consent” and “ot_consent_out_at” (valid for all *.opententacle.com sites). This data does not leave your device.",
   "privacy.hosting.title": "Hosting",
   "privacy.hosting.text":
     "The website is served by GitHub Pages (GitHub Inc.). When you open it, GitHub processes technically necessary connection data (e.g. IP address) to deliver and protect the website.",
   "privacy.rights.title": "Your rights",
   "privacy.rights.text":
-    "As we store no personal data, we cannot link any data to you. For questions, use the contact data in the imprint. You have the right to lodge a complaint with the Austrian Data Protection Authority.",
+    "You have the right to access, rectification, erasure, restriction, data portability and objection. You can withdraw your consent at any time, with effect for the future, under “Cookie settings” in the footer. For questions, use the contact data in the imprint. You have the right to lodge a complaint with the Austrian Data Protection Authority.",
 
   "imprint.title": "Imprint",
   "imprint.law": "Information according to § 5 ECG and § 25 MedienG (Austria)",

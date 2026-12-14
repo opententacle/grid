@@ -17,4 +17,6 @@ if (page === "privacy" || page === "imprint" || page === "calc" || page === "faq
   document.body.append(document.createElement("gc-app"));
 }
 
-void initAnalytics();
+await initAnalytics();
+const { showConsentBannerIfPending } = await import("./ui/gc-consent");
+showConsentBannerIfPending();

@@ -169,25 +169,33 @@ export const de = {
   "footer.back": "Zurück zum Rechner",
   "footer.version": "Version {version}",
   "footer.releaseNotes": "Release Notes auf GitHub",
+  "footer.consent": "Cookie-Einstellungen",
+
+  "consent.title": "Dürfen wir mitzählen?",
+  "consent.text":
+    "Mit Ihrer Zustimmung misst PostHog (Server in der EU), wie diese Website genutzt wird, und erkennt wiederkehrende Besuche über ein Cookie auf allen *.opententacle.com-Seiten. Ohne Zustimmung zählen wir nur anonym, ohne Cookies und ohne Speicherung auf Ihrem Gerät. Ihre Messdaten verlassen den Browser in keinem Fall. Sie können Ihre Wahl jederzeit unter „Cookie-Einstellungen“ ändern.",
+  "consent.more": "Mehr dazu in der Datenschutzerklärung.",
+  "consent.accept": "Akzeptieren",
+  "consent.reject": "Ablehnen",
 
   "privacy.title": "Datenschutz",
   "privacy.intro":
-    "Diese Website speichert keine personenbezogenen Daten. Wir verwenden keine Cookies.",
+    "Ihre Messdaten verlassen Ihren Browser nie. Für die Nutzungsstatistik fragen wir Sie beim ersten Besuch um Ihre Zustimmung.",
   "privacy.csv.title": "Ihre Messdaten",
   "privacy.csv.text":
     "Die CSV-Datei wird ausschließlich lokal in Ihrem Browser verarbeitet. Sie wird nicht an einen Server übertragen und nicht gespeichert. Nach dem Schließen oder Neuladen der Seite sind die Daten weg.",
-  "privacy.analytics.title": "Anonyme Nutzungsstatistik",
+  "privacy.analytics.title": "Nutzungsstatistik (PostHog)",
   "privacy.analytics.text":
-    "Für eine anonyme Nutzungsstatistik verwenden wir PostHog (PostHog Inc., Server in der EU, Frankfurt). PostHog läuft ohne Cookies und ohne Speicherung auf Ihrem Gerät; jeder Seitenaufruf wird als neuer, anonymer Besuch gezählt. Erfasst werden nur Seitenaufrufe und Bedienschritte (z. B. „Datei gelesen“, „Tarifjahr geändert“) mit groben Kennzahlen wie Anzahl der Monate. Keine Verbrauchswerte, keine Zählpunktnummern, keine Dateinamen. IP-Adressen werden nicht gespeichert.",
+    "Für die Nutzungsstatistik verwenden wir PostHog (PostHog Inc., Server in der EU, Frankfurt) als Auftragsverarbeiter. Erfasst werden nur Seitenaufrufe und Bedienschritte (z. B. „Datei gelesen“, „Tarifjahr geändert“) mit groben Kennzahlen wie Anzahl der Monate, dazu Browser, Gerätetyp, Referrer und Zeitpunkt. Keine Verbrauchswerte, keine Zählpunktnummern, keine Dateinamen. IP-Adressen werden nicht gespeichert. Wenn Sie zustimmen (Art. 6 Abs. 1 lit. a DSGVO, § 165 Abs. 3 TKG 2021), speichert PostHog eine zufällige, pseudonyme Kennung in einem Cookie und im lokalen Speicher (Gültigkeit 1 Jahr). Damit erkennen wir wiederkehrende Besuche auf grid.opententacle.com und opententacle.com. Wenn Sie ablehnen, speichert PostHog nichts auf Ihrem Gerät; Besuche werden nur anonym gezählt, über einen Hash, den PostHog auf dem Server bildet und täglich wechselt (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).",
   "privacy.storage.title": "Lokale Einstellungen",
   "privacy.storage.text":
-    "Ihre Wahl von Sprache und Farbschema wird im lokalen Speicher Ihres Browsers (localStorage) abgelegt, damit sie beim nächsten Besuch erhalten bleibt. Diese Daten verlassen Ihr Gerät nicht.",
+    "Ihre Wahl von Sprache und Farbschema wird im lokalen Speicher Ihres Browsers (localStorage) abgelegt, damit sie beim nächsten Besuch erhalten bleibt. Ihre Entscheidung zur Nutzungsstatistik speichern wir in den Cookies „ot_consent“ und „ot_consent_out_at“ (gelten für alle *.opententacle.com-Seiten). Diese Daten verlassen Ihr Gerät nicht.",
   "privacy.hosting.title": "Hosting",
   "privacy.hosting.text":
     "Die Website wird über GitHub Pages (GitHub Inc.) ausgeliefert. Beim Aufruf verarbeitet GitHub technisch notwendige Verbindungsdaten (z. B. IP-Adresse) zur Auslieferung und Absicherung der Website.",
   "privacy.rights.title": "Ihre Rechte",
   "privacy.rights.text":
-    "Da wir keine personenbezogenen Daten speichern, können wir Ihnen auch keine zuordnen. Bei Fragen erreichen Sie uns über die Kontaktdaten im Impressum. Sie haben das Recht auf Beschwerde bei der Österreichischen Datenschutzbehörde.",
+    "Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Eine Zustimmung können Sie jederzeit mit Wirkung für die Zukunft unter „Cookie-Einstellungen“ im Fußbereich widerrufen. Bei Fragen erreichen Sie uns über die Kontaktdaten im Impressum. Sie haben das Recht auf Beschwerde bei der Österreichischen Datenschutzbehörde.",
 
   "imprint.title": "Impressum",
   "imprint.law": "Informationen gemäß § 5 ECG und § 25 MedienG",

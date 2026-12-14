@@ -27,7 +27,7 @@
     "d3-selection": "^3.0.0",
     "d3-shape": "^3.2.0",
     "lit": "^3.3.3",
-    "posthog-js": "^1.438.10"
+    "posthog-js": "^1.459.1"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.15",
